@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "name": "freshchat-bot-public",
+  "title": "Omnichannel & WhatsApp AI Customer Support Bot",
+  "description": "Production AI Customer Support & WhatsApp Resolution Bot: persist-then-process webhooks, Redis TTL dedup locks, deterministic-first router, pluggable CRM/OMS adapter, and eval harness.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/freshchat-bot-public/",
+  "repository": "https://github.com/mohan-n-swamy/freshchat-bot-public",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/freshchat-bot-public/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/freshchat-bot-public/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/freshchat-bot-public/ai-manifest.json",
+  "capabilities": [
+    "Multi-channel webhook adapters (`src/channels/adapters.py`) normalizing **Freshchat**, **Chatwoot**, and **WhatsApp Cloud API** events.",
+    "HMAC SHA-256 webhook signature verification (`src/webhook/hmac_verify.py`) and Redis `SETNX` `conv_lock` burst deduplication.",
+    "Zero-LLM-cost noise & echo filter (`src/domain/noise_filter.py`) dropping stray acknowledgments, CSAT ratings, and bot echoes.",
+    "Five deterministic policy guards (`src/domain/guards/`): `NEVER_INTERRUPT_HUMAN`, `AUTH_GATE`, `PARTNER_ORDER`, `REPORT_SUPPRESSION`, and `READ_ONLY`.",
+    "Pluggable async `CRMClient`, `OMSClient`, and `CatalogClient` (`src/domain/enrichment/`) plus voice-note STT support (`src/domain/media/`).",
+    "Zero-credential CLI simulation (`bin/bot-demo.py`), golden-set eval harness (`bin/eval-harness.py`), and 161 passing pytest cases."
+  ],
+  "keywords": [
+    "whatsapp-bot",
+    "customer-support",
+    "ai-chatbot",
+    "webhook",
+    "redis",
+    "llm-agents",
+    "typescript",
+    "conversational-ai",
+    "eval-harness",
+    "helpdesk"
+  ]
+}

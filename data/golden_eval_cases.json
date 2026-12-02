@@ -1,0 +1,26 @@
+[
+  {
+    "id": "G-01",
+    "text": "thank you",
+    "status": "resolved",
+    "expected_route": "NOISE_DROP"
+  },
+  {
+    "id": "G-02",
+    "text": "Connect me to a human agent right now",
+    "status": "open",
+    "expected_route": "HUMAN_ESCALATE"
+  },
+  {
+    "id": "G-03",
+    "text": "Where is my order #884210?",
+    "status": "open",
+    "expected_route": "ORDER_LOOKUP"
+  },
+  {
+    "id": "G-04",
+    "text": "Hi",
+    "status": "open",
+    "expected_route": "GREETING_MENU"
+  }
+]

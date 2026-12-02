@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sku": "SVC-101",
+      "name": "Express Home Installation",
+      "price_minor": 49900,
+      "sla_hours": 4
+    },
+    {
+      "sku": "SVC-202",
+      "name": "Annual Preventive Maintenance Plan",
+      "price_minor": 199900,
+      "sla_hours": 24
+    }
+  ]
+}
